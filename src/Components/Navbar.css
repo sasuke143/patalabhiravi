@@ -1,0 +1,68 @@
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:#f3f3f3;
+  font-family:Arial;
+}
+
+/* logo */
+
+.logo h1{
+  font-size:40px;
+  margin:0;
+  color:#4a1f1f;
+}
+
+.logo span{
+  font-size:14px;
+  color:#444;
+}
+
+/* menu */
+
+.menu{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.menu a{
+  text-decoration:none;
+  color:#333;
+  font-size:16px;
+}
+
+.menu a:hover{
+  border-bottom:2px solid #4a1f1f;
+}
+
+/* right section */
+
+.right{
+  display:flex;
+  align-items:center;
+  gap:25px;
+}
+
+.login{
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+
+.cart{
+  position:relative;
+  font-size:20px;
+}
+
+.cart-count{
+  position:absolute;
+  top:-8px;
+  right:-12px;
+  background:#fff;
+  border:1px solid #000;
+  font-size:12px;
+  padding:2px 5px;
+}

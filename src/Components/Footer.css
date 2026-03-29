@@ -1,0 +1,54 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 60px;
+  background: white;
+  color: black;
+}
+
+/* left */
+
+.footer-left {
+  width: 50%;
+}
+
+.logo {
+  color: crimson;
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* right */
+
+.footer-right {
+  margin-top: 30px;
+  width: 40%;
+  text-align: right;
+}
+
+.footer-right h3 {
+  margin-bottom: 5px;
+}
+
+.socials {
+  margin-top: 10px;
+}
+
+.socials a {
+  display: inline-block;
+  margin-left: 15px;
+  color: red;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  color: crimson;
+}
+.logo {
+  color: crimson;
+  text-shadow: 0 0 10px red;
+}
